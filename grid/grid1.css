@@ -3,7 +3,7 @@
 }
 
 body{
-    display: grid;
+    display:grid;
     grid-template-areas:
         "header header header"
         "nav nav nav"

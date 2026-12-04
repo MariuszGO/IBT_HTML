@@ -1,0 +1,23 @@
+main p{
+    background-color: antiquewhite;
+    display: inline;
+}
+
+p:nth-child(1){
+    font-size: 10px;
+}
+
+p:nth-child(3){
+    opacity: 0.5;
+    font-size: 32px;
+}
+
+p:nth-child(5){
+    font-size: 18px;
+}
+p:nth-child(5){
+    font-size: 40px;
+    color: rgb(99, 99, 7);
+}
+
+
