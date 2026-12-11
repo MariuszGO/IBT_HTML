@@ -38,7 +38,26 @@ if($haslo != "Admin123"){
     echo "błędne hasło";
 }
 
+//Pętle
+//for
 
+$imiona = array("JAN","ADAM","PAWEŁ","WOJCIECH","CEZARY");
+
+
+echo "<br><br>";
+for ($i = 0 ; $i < 10 ; $i++){
+    echo $i+1 . "Dzień dobry <BR> ";
+}
+echo "<br> FOR:<br>";
+for ($i=0; $i < sizeof($imiona); $i++){
+    echo $imiona[$i] . " ";
+}
+echo "<br>FOREACH:<br>";
+//foreach
+
+foreach($imiona as $klucz){
+    echo $klucz." ";
+}
 
 
 ?>
