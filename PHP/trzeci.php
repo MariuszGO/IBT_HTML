@@ -38,6 +38,53 @@ if($haslo != "Admin123"){
     echo "błędne hasło";
 }
 
+//Switch
+$dzien = 31;
+
+
+switch($dzien){
+    case 0:
+            echo "poniedziałek";
+            break;
+    case 1:
+            echo "wtorek";
+            break;
+    case 2:
+            echo "środa";
+            break;
+    case 3:
+            echo "czwartek";
+            break;
+    case 4:
+            echo "piątek";
+            break;
+    case 5:
+            echo "sobota";
+            break;
+    case 6:
+            echo "niedziela";
+            break;
+    default:
+            echo "niepoprawna wartość";
+            break;
+            }
+    
+    $miesiac = "styczen";
+
+    switch($miesiac){
+    case "styczen":
+            echo "Jest miesiąc Styczeń $miesiac";
+            
+            break;
+    case "luty":
+            echo "Jest miesiąc Luty";
+            break;
+    case "marzec":
+            echo "Jest miesiąc Marzec";
+            break;
+    }
+
+
 //Pętle
 //for
 
@@ -59,5 +106,21 @@ foreach($imiona as $klucz){
     echo $klucz." ";
 }
 
+//while
+
+echo "<br>while<br>";
+$zmienna = -5;
+while($zmienna <=  10){
+echo "Dzień dobry <BR> ";
+$zmienna++;
+}
+
+echo "<br>do while<br>";
+//do while
+$zmienna = -5;
+do{
+echo "Dzień dobry <BR> ";
+$zmienna++;
+}while($zmienna <=  10);
 
 ?>
